@@ -1,0 +1,4 @@
+requests>=2.31.0
+# Optional: for Parquet export (--formats parquet)
+# pandas>=2.0.0
+# pyarrow>=14.0.0

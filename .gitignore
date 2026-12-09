@@ -1,0 +1,13 @@
+# 빌드 중간 파일 (exe는 올림)
+build/
+dist/*
+!dist/*.exe
+__pycache__/
+*.pyc
+
+# 수집한 기사: 저작권은 각 언론사에 있으므로 올리지 않음
+output/
+*.jsonl
+*.csv
+*.parquet
+*.checkpoint.json
