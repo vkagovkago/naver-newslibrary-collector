@@ -1,7 +1,7 @@
-# 빌드 중간 파일 (exe는 올림)
+# 빌드 중간 파일 (exe는 최신 v4만 올림)
 build/
 dist/*
-!dist/*.exe
+!dist/NaverNewsLibraryCollector_v4.exe
 __pycache__/
 *.pyc
 
